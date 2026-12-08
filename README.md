@@ -62,7 +62,7 @@ Evaluated passive building envelope retrofits for UBCO campus structures under *
     <td align="center" width="50%">
       <img src="./assets/cld_thermal_system.png" alt="UBCO Thermal Causal Loop Diagram" width="100%"/>
       <br/>
-      <sub><b>Fig 1. Systems Boundary (CLD):</b> Feedback loops mapping solar load, indoor heat retention, and cooling demand to pinpoint passive shading interventions.</sub>
+      <sub><b>Fig 1. Systems Boundary (CLD):</b> Feedback loops mapping solar load, indoor heat retention, and cooling demand to pinpoint passive shading interventions.<img width="2400" height="1792" alt="kv7at6kv7at6kv7a" src="https://github.com/user-attachments/assets/929ef2ae-5a34-4056-94de-00d32d95049e" />
     </td>
     <td align="center" width="50%">
       <img src="./assets/solidworks_solar_sim.gif" alt="SOLIDWORKS 2026 Solar Radiation Simulation" width="100%"/>
