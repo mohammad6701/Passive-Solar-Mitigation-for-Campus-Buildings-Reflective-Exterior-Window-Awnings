@@ -1,3 +1,4 @@
+<img width="900" height="680" alt="89933376ae7db209b3286a0f24c6b9522b90495ff27828aa9538357c3c844c19" src="https://github.com/user-attachments/assets/c2f08da1-7de3-43ab-904a-8939b3453b94" />
 <div align="center">
 
 # Passive Thermal Mitigation: Exterior Window Awnings
@@ -67,7 +68,7 @@ Evaluated passive building envelope retrofits for UBCO campus structures under *
     <td align="center" width="50%">
       <img src="./assets/solidworks_solar_sim.gif" alt="SOLIDWORKS 2026 Solar Radiation Simulation" width="100%"/>
       <br/>
-      <sub><b>Fig 2. CAD & Solar Simulation:</b> Iterative awning slope geometry in SOLIDWORKS Design 2026 evaluating direct solar radiation blockage at peak afternoon angles.</sub>
+      <sub><b>Fig 2. CAD & Solar Simulation:</b> Iterative awning slope geometry in SOLIDWORKS Design 2026 evaluating direct solar radiation blockage at peak afternoon angles.<img width="900" height="680" alt="89933376ae7db209b3286a0f24c6b9522b90495ff27828aa9538357c3c844c19" src="https://github.com/user-attachments/assets/9c7bc0f5-1e6d-4a61-b713-5e11991420d3" />
     </td>
   </tr>
   <tr>
@@ -94,3 +95,4 @@ Evaluated passive building envelope retrofits for UBCO campus structures under *
 [![Personal Reflection](https://img.shields.io/badge/View_Personal_Reflection_Page-334155?style=for-the-badge&logo=youtube&logoColor=D97706)](./REFLECTION.md)
 
 </div>
+
