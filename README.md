@@ -85,7 +85,7 @@ Evaluated passive building envelope retrofits for UBCO campus structures under *
 
 * **Systems Analysis:** Modeled building thermal dynamics and defined quantitative requirements grounded in peer-reviewed building science literature.
 * **CAD & Simulation:** Built parametric awning geometries and ran solar radiation workflows in **SOLIDWORKS Design 2026**.
-* **Engineering Feasibility:** Established realistic performance ceilings—documenting that while passive shading significantly reduces baseline thermal load, hybrid integration with active cooling remains necessary during 35°C+ heat domes.
+* **Engineering Feasibility:** Established realistic performance ceiling documents that, while passive shading significantly reduces baseline thermal load, hybrid integration with active cooling remains necessary during 35°C+ heat domes.
 
 ---
 
