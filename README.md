@@ -15,7 +15,7 @@
 ## Executive Summary (Non-Technical Overview)
 
 > **The Problem:** Extreme summer heatwaves drive indoor building temperatures to unsafe levels, overloading air conditioning systems and campus energy grids.  
-> **The Solution:** A passive, low-maintenance exterior window awning system that blocks direct solar radiation *before* it penetrates glass facades—lowering indoor heat buildup without consuming electricity.
+> **The Solution:** A passive, low-maintenance exterior window awning system that blocks direct solar radiation *before* it penetrates glass facades and lowers indoor heat buildup without consuming electricity.
 
 ---
 
