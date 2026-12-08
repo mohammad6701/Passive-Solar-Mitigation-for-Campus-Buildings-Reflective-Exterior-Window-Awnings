@@ -1,4 +1,3 @@
-<img width="900" height="680" alt="89933376ae7db209b3286a0f24c6b9522b90495ff27828aa9538357c3c844c19" src="https://github.com/user-attachments/assets/c2f08da1-7de3-43ab-904a-8939b3453b94" />
 <div align="center">
 
 # Passive Thermal Mitigation: Exterior Window Awnings
