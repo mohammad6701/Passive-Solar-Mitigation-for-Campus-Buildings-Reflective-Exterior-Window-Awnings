@@ -70,10 +70,6 @@ Evaluated passive building envelope retrofits for UBCO campus structures under *
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
-      <img src="./assets/lifecycle_cost_chart.png" alt="Lifecycle Cost vs Durability Comparison" width="75%"/>
-      <br/>
-      <sub><b>Fig 3. Lifecycle Trade-Off Matrix:</b> Cost and durability benchmark justifying metal/louver awnings over fabric variants and full-roof coatings.</sub>
     </td>
   </tr>
 </table>
