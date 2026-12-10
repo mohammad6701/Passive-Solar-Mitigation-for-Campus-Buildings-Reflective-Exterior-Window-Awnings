@@ -11,7 +11,7 @@
 
 <!-- OPTION B: Clickable YouTube/Vimeo thumbnail (replace VIDEO_ID) -->
 <a href="https://www.youtube.com/watch?v=VIDEO_ID">
-  <img src="[https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg](https://youtu.be/_spCDPovlhY)" alt="Watch Reflection Video" width="70%"/>
+  <img src="https://youtu.be/_spCDPovlhY" alt="Watch Reflection Video" width="70%"/>
 </a>
 <br/>
 <sub><i>Click above to watch the full video reflection (What? / So What? / Now What? / Information Gaps).</i></sub>
